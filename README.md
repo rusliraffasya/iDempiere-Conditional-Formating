@@ -1,0 +1,1 @@
+# iDempiere-Conditional-Formating
